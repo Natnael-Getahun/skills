@@ -10,10 +10,10 @@ The skill covers composition grammar, the canonical round face, bodies and wings
 
 ### Install
 
-Copy or symlink the folder into your agent's skills directory:
+Give your agent the repo link and ask it to install the skill for you:
 
 ```
-tradition-ethiopian-art/SKILL.md
+Install the skill from https://github.com/Natnael-Getahun/skills for me.
 ```
 
-For example, in Claude Code: `~/.claude/skills/tradition-ethiopian-art/`, or in OpenCode: `~/.config/opencode/skills/tradition-ethiopian-art/`.
+Your agent copies or links `tradition-ethiopian-art/SKILL.md` into its skills directory for you.
